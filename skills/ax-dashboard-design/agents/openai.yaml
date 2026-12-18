@@ -1,0 +1,4 @@
+interface:
+  display_name: "AX Dashboard Design"
+  short_description: "AX 프리셋 화면의 표, 셀 편집 패널과 반응형 스타일을 재사용합니다"
+  default_prompt: "$ax-dashboard-design 스킬을 사용해 AX Dashboard 프리셋 화면과 같은 스타일로 이 페이지를 구성해 주세요."

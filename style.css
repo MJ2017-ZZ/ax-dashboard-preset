@@ -212,3 +212,4 @@ pre{max-height:56vh;overflow:auto;background:#f6f7fb;font:13px/1.5 var(--mono);p
  #summary{height:45px}
 }
 
+@media(min-width:1051px) and (min-height:841px){#sensor-list label{min-height:40px}}
