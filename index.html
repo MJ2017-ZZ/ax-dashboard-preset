@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>대시보드 프리셋 · AX Dashboard</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="shell bar">
+  <div class="brand"><img src="mark.svg" alt="" width="32" height="32">AX Dashboard</div>
+  <nav aria-label="메인"><button data-act="home" aria-current="page">프리셋</button><button data-act="catalog">카탈로그</button></nav>
+  <div class="right"><button data-act="help" class="plain" aria-label="사용 방법"></button><span class="divider"></span><span class="avatar">AX</span></div>
+</div></header>
+<main class="shell">
+  <div class="heading"><h1>대시보드 프리셋</h1><div id="actions"></div></div>
+  <section id="workspace" aria-label="프리셋 편집">
+    <div class="card matrix">
+      <div id="tools" class="tools"></div>
+      <div class="scroller"><table aria-label="분석 설정"><thead></thead><tbody></tbody></table></div>
+      <div id="summary"></div>
+    </div>
+    <aside class="card" id="editor" aria-label="셀 설정"></aside>
+  </section>
+  <section id="library" class="card" hidden></section>
+</main>
+<div id="popup" popover="auto"></div>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" role="status" popover="manual"></div>
+</body></html>
